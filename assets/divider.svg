@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="24" viewBox="0 0 880 24">
+  <defs>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2b213a"/>
+      <stop offset="25%" stop-color="#b967ff"/>
+      <stop offset="50%" stop-color="#ff71ce"/>
+      <stop offset="75%" stop-color="#01cdfe"/>
+      <stop offset="100%" stop-color="#2b213a"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-880 0" to="880 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="40" y="10" width="800" height="3" rx="1.5" fill="url(#neon)" filter="url(#glow)"/>
+  <circle cx="440" cy="11.5" r="4" fill="#ff71ce" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

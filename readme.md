@@ -1,439 +1,149 @@
 <div align="center">
 
-<!-- BMA Brand Logo -->
-<img src="https://raw.githubusercontent.com/Boussaid001/Boussaid001/main/BMA.png" alt="BMA Brand" width="120" height="120" style="border-radius: 50%; box-shadow: 0 4px 8px rgba(99, 102, 241, 0.3);">
-
-<br/>
-
-<!-- Animated Typing Header -->
-<a href="https://boussaidmohamedamine.online">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&multiline=true&width=800&height=100&lines=Mohamed+Amine+Boussaid;Software+Engineer+%7C+Full-Stack+Developer;Building+Scalable+Solutions+with+AI" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Animated Wave -->
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40px" height="40px">
-
-<!-- Profile Views Counter -->
-<img src="https://komarev.com/ghpvc/?username=Boussaid001&label=Profile%20views&color=6366f1&style=flat" alt="Profile Views" />
-
-<!-- Social Links with Icons -->
-<p align="center">
-  <a href="https://boussaidmohamedamine.online" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-6366F1?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/Boussaid001" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:mohamedamine.boussaid@polytechnicien.tn">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://github.com/Boussaid001" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-```typescript
-const mohamedAmine = {
-    location: "Sousse, Tunisia 🇹🇳",
-    lookingFor: "Internship Opportunities",
-    
-    lifePhilosophy: "Building scalable solutions that combine technical excellence with exceptional UX",
-    
-    techStack: {
-        languages: ["JavaScript/TypeScript", "Python", "Golang", "Java", "Dart", "C++", "Scala"],
-        frontend: ["React", "Angular", "Flutter", "PWA", "Tailwind CSS"],
-        backend: ["Node.js", "Express.js", "Golang/Gin", "Django", "Spring Boot"],
-        databases: ["PostgreSQL", "MongoDB", "MySQL", "Redis", "Firebase"],
-        cloudDevOps: ["Docker", "Kubernetes", "Nginx", "PM2", "CI/CD"],
-        aiData: ["OpenAI GPT", "NLP", "Apache Spark", "Hadoop", "TensorFlow"]
-    },
-    
-    architecture: ["Microservices", "Event-Driven (Kafka)", "REST/GraphQL APIs", "gRPC"],
-    
-    certifications: ["Cisco DevNet Associate", "CCNA", "SFPC™ Scrum", "MongoDB"]
-};
-```
-
----
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🏠 SmartMoney Platform
-**Canadian Immigration & Investment Solution**
-
-[![Live](https://img.shields.io/badge/🌐_Live-6366F1?style=flat-square)](https://smartmoney.com)
-![Tech Stack](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tech Stack](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-
-**Features:**
-- 🏘️ Real estate management
-- 📈 Financial markets integration
-- 🤖 AI-powered financial assistant
-- 🔐 OAuth2.0 authentication
-- ⚡ PWA with offline support
-
-**Tech:** React • Node.js • Express.js • MongoDB • PostgreSQL • OpenAI API • PWA
-
-</td>
-<td width="50%">
-
-### 💰 EarnBits Platform
-**Digital Advertising & Rewards Platform**
-
-[![Demo](https://img.shields.io/badge/🎬_Demo-10B981?style=flat-square)](https://earnbits.demo)
-![Tech Stack](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/Golang-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white)
-
-**Features:**
-- 📊 Campaign management
-- ⏱️ Real-time bidding
-- 💳 Stripe payment processing
-- 🐳 Containerized microservices
-- 🔄 CI/CD pipeline
-
-**Tech:** Angular • TypeScript • Golang • PostgreSQL • Docker • Stripe API
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🛒 Vahila Backend
-**E-commerce Microservices Platform**
-
-![Tech Stack](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-
-**Architecture:**
-- ⚡ Event-driven with Kafka
-- 🔌 gRPC microservices
-- 📡 GraphQL & REST APIs
-- 🗄️ MongoDB & Redis caching
-- 🔑 JWT authentication
-
-**Tech:** Node.js • Docker • Kafka • gRPC • GraphQL • MongoDB • Redis
-
-</td>
-<td width="50%">
-
-### 🤖 YouTube Auto Responder
-**AI-Powered Comment Response System**
-
-![Tech Stack](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/GPT--4-412991?style=flat-square&logo=openai&logoColor=white)
-![Tech Stack](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-
-**Features:**
-- 🧠 GPT-4 integration
-- 💬 Sentiment analysis
-- 📺 YouTube API integration
-- ⚡ Real-time monitoring
-- 🎯 Contextual responses
-
-**Tech:** Python • OpenAI GPT-4 • YouTube API • Flask • SQLite • NLP
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Professional Experience
-
-<details open>
-<summary><b>🚀 AltaDigit - Summer Intern</b> <i>(July 2025 - September 2025)</i></summary>
-<br/>
-
-- 🏗️ Developed **SmartMoney** platform for Canadian immigration & investment
-- 🔐 Implemented secure authentication with OAuth2.0 and Google OAuth
-- 🤖 Integrated AI-powered financial assistant using OpenAI API
-- 🏠 Built real estate management and financial markets features
-- ☁️ Deployed on VPS with Nginx, SSL/TLS, and PM2 for production-grade performance
-
-</details>
-
-<details>
-<summary><b>🛡️ TUDIGISEC - Summer Intern</b> <i>(July 2024 - September 2024)</i></summary>
-<br/>
-
-- 🏢 Developed security platform with **multi-tenancy architecture**
-- 📝 Contributed to specifications and conceptual design
-- 🔒 Implemented security best practices and access control
-
-</details>
-
-<details>
-<summary><b>☁️ Tunisian Cloud - Bachelor's Degree Intern</b> <i>(Feb 2023 - June 2023)</i></summary>
-<br/>
-
-- 📊 Built **agile and predictive project management platform**
-- 📐 Created comprehensive technical specifications
-- 🏗️ Designed scalable architectural documentation
-
-</details>
-
-<details>
-<summary><b>🎙️ TITC - Co-founder</b> <i>(Dec 2021 - Jan 2025)</i></summary>
-<br/>
-
-- 🎤 Led online event podcasts across Tunisia
-- 👥 Built IT community initiatives
-- 🎨 Managed graphic design and IT infrastructure
-
-</details>
-
----
-
-## 🛠️ Technology Arsenal
-
-### Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,go,java,dart,cpp,scala" alt="Languages" />
-</p>
-
-### Frontend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,angular,flutter,tailwind,materialui,bootstrap,html,css" alt="Frontend" />
-</p>
-
-### Backend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,go,django,spring,flask,laravel" alt="Backend" />
-</p>
-
-### Databases & Caching
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,firebase,sqlite" alt="Databases" />
-</p>
-
-### DevOps & Cloud
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,git,github,gitlab" alt="DevOps" />
-</p>
-
-### AI & Data Engineering
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" alt="AI" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark" />
-  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" alt="Hadoop" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
-</p>
-
-### Tools & Others
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,postman,npm,maven,webpack" alt="Tools" />
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Boussaid001&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Boussaid001&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Boussaid001&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</div>
-
-### 🏆 GitHub Trophies
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Boussaid001&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
-</div>
-
-### 📈 Contribution Graph
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Boussaid001&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution Graph" />
-</div>
-
----
-
-## 🎨 Advanced Profile Animations
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎯 3D Contribution Graph
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Boussaid001/Boussaid001/output/profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);" />
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-### 🐍 Contribution Snake Animation
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Boussaid001/Boussaid001/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Boussaid001/Boussaid001/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Boussaid001/Boussaid001/output/github-contribution-grid-snake.svg" style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 12px rgba(99, 102, 241, 0.2);" />
-  </picture>
-</div>
-
-</td>
-</tr>
-</table>
-
-<div align="center" style="margin-top: 20px;">
-  <i>🎨 Animations auto-update every 6 hours • Powered by GitHub Actions • BMA Brand 🎨</i>
-</div>
-
-</div>
-
----
-
-## 🎓 Certifications & Education
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎓 Education
-- **Polytechnic Sousse** (2023-2026)
-  - Software Engineering
-- **ISIMM Monastir** (2020-2023)
-  - Bachelor's in Computer Science
-
-</td>
-<td width="50%" valign="top">
-
-### 📜 Certifications
-- 🌐 **Cisco DevNet Associate** (2025-2027)
-- 🔧 **CCNA 1 & 2** (2024-2026)
-- 📋 **SFPC™ Scrum** (2024-2026)
-- 🗃️ **MongoDB Certification** (2024-2026)
-
-</td>
-</tr>
-</table>
-
----
-
-## 🌟 Community & Leadership
-
-<div align="center">
-
-| Organization | Role | Period |
-|-------------|------|--------|
-| 🔬 **IEEE** | Member | 2024 - Present |
-| 💻 **ACM EPS Club** | Member | 2024 - 2025 |
-| 🎨 **CPU ISIMM** | Graphic Designer | 2021 - 2023 |
-| 🌟 **Young Creative Minds** | Vice President | 2019 - 2021 |
-
-</div>
-
----
-
-## 🌐 Languages
-
-<div align="center">
-
-| Language | Level |
-|----------|-------|
-| 🇹🇳 **Arabic** | Native |
-| 🇫🇷 **French** | DELF B2 |
-| 🇬🇧 **English** | B2 |
-
-</div>
-
----
-
-## 💡 Core Competencies
-
-<div align="center">
-
-```mermaid
-mindmap
-  root((Mohamed Amine))
-    Technical Skills
-      Full Stack Development
-      Cloud Architecture
-      AI Integration
-      Microservices
-    Architecture
-      Event Driven
-      REST GraphQL
-      gRPC
-      Kafka
-    Soft Skills
-      Problem Solving
-      Leadership
-      Communication
-      Critical Thinking
-    Domains
-      E commerce
-      FinTech
-      Security
-      Big Data
-```
-
-</div>
-
----
-
-## 📫 Let's Connect!
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Open+to+Internship+Opportunities!;Let's+Build+Something+Amazing+Together!;Always+Learning%2C+Always+Growing!" alt="Footer Typing SVG" />
+<img src="assets/header.svg" width="100%" alt="Mohamed Amine Boussaid — DevOps & Full-Stack Engineer"/>
 
 <br/><br/>
 
-<p>
-  <a href="https://boussaidmohamedamine.online" target="_blank">
-    <img src="https://img.shields.io/badge/🌐_Visit_My_Portfolio-6366F1?style=for-the-badge&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
+<img src="assets/terminal.svg" width="720" alt="$ whoami — devops &amp; full-stack engineer"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=900&color=FF71CE&center=true&vCenter=true&width=680&lines=infrastructure+%E2%86%92+code+%E2%86%92+production;docker+%C2%B7+kubernetes+%C2%B7+kafka+%C2%B7+ci%2Fcd;4%2B+client+apps+in+production+%C2%B7+real+traffic%2C+real+uptime;sousse%2C+tunisia+%C2%B7+working+with+international+teams" alt="typing"/>
 
 <p>
-  <a href="mailto:mohamedamine.boussaid@polytechnicien.tn">
-    <img src="https://img.shields.io/badge/📧_Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://linkedin.com/in/Boussaid001" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Boussaid001" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <a href="https://boussaidmohamedamine.online"><img src="https://img.shields.io/badge/portfolio-12002e?style=for-the-badge&logo=google-chrome&logoColor=ff71ce" alt="portfolio"/></a>
+  <a href="https://www.linkedin.com/in/boussaidmohamedamine/"><img src="https://img.shields.io/badge/linkedin-12002e?style=for-the-badge&logo=linkedin&logoColor=01cdfe" alt="linkedin"/></a>
+  <a href="mailto:contact@boussaidmohamedamine.com"><img src="https://img.shields.io/badge/email-12002e?style=for-the-badge&logo=gmail&logoColor=ff71ce" alt="email"/></a>
+  <a href="https://www.credly.com/users/mohamed-amine-boussaid/badges"><img src="https://img.shields.io/badge/credly-12002e?style=for-the-badge&logo=credly&logoColor=fffb96" alt="credly"/></a>
+  <img src="https://komarev.com/ghpvc/?username=Boussaid001&label=views&color=b967ff&style=for-the-badge" alt="profile views"/>
 </p>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=40&fontColor=fff&animation=twinkling&fontAlignY=70" width="100%"/>
-
-<sub>⭐️ From [Boussaid001](https://github.com/Boussaid001) with 💙</sub>
 
 </div>
 
----
+## whoami
 
-<!-- Visitor Counter -->
+DevOps Consultant at **AltaDigit**, final-year Software Engineering student at **Polytechnique Sousse** (class of 2026). I take platforms from first commit to production — infrastructure, pipelines, and the apps running on them. Currently maintaining **4+ client applications in production** under daily traffic, and previously led 10+ projects inside an international team spanning Belgium, France, Canada and Tunisia.
+
+Open to **DevOps or Full-Stack Engineer** roles in product teams that ship.
+
+<div align="center"><img src="assets/chat.svg" width="720" alt="ops channel — live conversation"/></div>
+
+## stack
+
+**platform & devops**
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,jenkins,githubactions&theme=dark&perline=8" alt="devops core"/>
+&nbsp;
+<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg" alt="helm"/>
+&nbsp;
+<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/argocd/argocd-original.svg" alt="argocd"/>
+</p>
+
+**cloud & systems**
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,azure,nginx,linux,bash,git,prometheus,grafana&theme=dark&perline=8" alt="cloud and systems"/>
+&nbsp;
+<img src="assets/icon-ovh.svg" height="46" alt="OVH"/>
+&nbsp;
+<img src="assets/icon-hostinger.svg" height="46" alt="Hostinger"/>
+&nbsp;
+<img src="assets/icon-contabo.svg" height="46" alt="Contabo"/>
+</p>
+
+`OVH rack servers` `VPS` `HA clusters` `DB replication` `Load balancing` `Backup & restore`
+
+<br/>
+
+**backend & architecture**
+
+<p>
+<img src="https://skillicons.dev/icons?i=nestjs,nodejs,fastapi,flask,go,kafka,graphql,postgres&theme=dark&perline=8" alt="backend"/>
+</p>
+
+**frontend & mobile**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,tailwind,python,mongodb,redis&theme=dark&perline=8" alt="frontend"/>
+</p>
+
+`Keycloak` `n8n` `RAG / STT-TTS` `Doppler` `PM2` `OAuth 2.0 / JWT` `Spark` `ElasticSearch`
+
+## experience
+
+| | role | what shipped |
+|---|---|---|
+| **Sep 2026 — now** | **DevOps Consultant** · AltaDigit | Scalable infra + HA databases for a multi-feature business platform; CI/CD support for dev teams; production environments and server performance |
+| **Feb — Jun 2026** | **Final-Year Engineering Internship** · Update IT — SRTV | Smart tourism platform in production: **7 business microservices** on event-driven Kafka, voice AI agent (STT/TTS + RAG + n8n) automating **40% of bookings**, Keycloak auth, Jenkins + Docker Compose + Doppler + Docker Hub pipeline |
+| **Dec 2025 — Aug 2026** | **Junior Project Manager** · Glybette | 10+ projects end-to-end in a distributed international team; Agile/Scrum + Waterfall, delivery times **−30%** |
+| **Jul — Sep 2025** | **Dev Intern** · AltaDigit — SmartMoney | Canada immigration & investment platform (Next.js, Flask, PostgreSQL, MongoDB, OpenAI); VPS production deploy with Nginx/SSL/PM2/PWA — load time **−35%** |
+| **Jul — Sep 2024** | **Cyber & Network Intern** · TDS Global Technologies, Paris | Multi-tenant CyberOps platform architecture: isolated client environments, data partitioning |
+| **Feb — Jun 2023** | **Bachelor Internship** · Tunisian Cloud | Hybrid agile/predictive project-management platform (Angular, Golang, PostgreSQL); architecture docs adopted by the team |
+
+## selected work
+
+| project | impact |
+|---|---|
+| **SRTV smart tourism** — web + mobile | 7 microservices (streaming, lodging, taxi, bookings, notifications, AI agent) — **40% of requests automated** via RAG voice agent |
+| **Client platforms** (NDA) | **4+ web/mobile apps in production** — full cycle owned: architecture → deploy (VPS, Docker, Nginx, SSL) → maintenance |
+| **Vahila** — e-commerce backend | Event-driven microservices with Kafka + gRPC + GraphQL — latency **−50%** |
+| **SmartMoney** — immigration & fintech | Real-time markets, AI assistant, web scraping — **−35% load time** on VPS prod |
+| **EarnBits** — ads & rewards | Real-time bidding + crypto payments (Angular, Golang, OAuth 2.0, Docker, CI/CD) |
+| **DataFlow Analytics** | Distributed ETL sized for **1M+ events/day** (Spark, Kafka, HDFS, ElasticSearch) |
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## signal
+
 <div align="center">
-  <img src="https://count.getloli.com/get/@Boussaid001?theme=moebooru" alt="Visitor Count" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Boussaid001&theme=2077" alt="profile details"/>
+
+<img width="24%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Boussaid001&theme=2077" alt="stats"/>
+<img width="24%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Boussaid001&theme=2077" alt="repos per language"/>
+<img width="24%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Boussaid001&theme=2077" alt="most commit language"/>
+<img width="24%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Boussaid001&theme=2077&utcOffset=1" alt="productive time"/>
+
+<br/><br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Boussaid001&show_icons=true&theme=synthwave&hide_border=true&bg_color=2b213a&rank_icon=github" alt="github stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Boussaid001&layout=compact&theme=synthwave&hide_border=true&bg_color=2b213a&langs_count=8" alt="top langs"/>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=Boussaid001&theme=synthwave&hide_border=true&background=2b213a" alt="streak"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Boussaid001&bg_color=2b213a&color=ff71ce&line=b967ff&point=01cdfe&area=true&area_color=b967ff&hide_border=true" alt="activity graph" width="100%"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Boussaid001/Boussaid001/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" width="100%"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Boussaid001/Boussaid001/main/github-metrics.svg" alt="metrics" width="100%"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/Boussaid001/Boussaid001/output/profile-3d-contrib/profile-night-rainbow.svg" alt="3d contributions" width="100%"/>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## credentials
+
+`Cisco DevNet Associate` · `SFPC Scrum Fundamentals (CertiProf)` · `CCNA 1 & 2` · `MongoDB University`
+
+**Polytechnique Sousse** — Software Engineering, 2023 → 2026 · **ISIMM Monastir** — Computer Science BSc, 2020 → 2023
+
+Arabic `native` · French `DELF B2` · English `B2`
+
+<div align="center">
+
+<img src="assets/footer.svg" width="100%" alt="open to devops / full-stack roles"/>
+
 </div>
